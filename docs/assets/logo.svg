@@ -1,0 +1,7 @@
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="none"/>
+  <!-- "EDIT" in a serif-style representation -->
+  <text x="200" y="100" text-anchor="middle" font-family="serif" font-size="72" font-weight="300" letter-spacing="0.2em" fill="#2C2C2C">EDIT</text>
+  <!-- "CREATIVE STUDIO" in a sans-serif style -->
+  <text x="200" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="400" letter-spacing="0.5em" fill="#96897F">CREATIVE STUDIO</text>
+</svg>
